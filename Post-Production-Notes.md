@@ -55,6 +55,16 @@ GUI: The approach for the GUI was to be simple, but usable. I accomplished this 
 Back Propagation:
 Inorder, to work with our neural network, instead of taking one big matrix with the weights, we used the we the forward propagation we already had and calculated the errors on each layer and delta individually. We then updated the weights at each layer following the following the calculations provided in the pseudocode. So we didn’t use the forward propagation pseudocode provided in the algorithm.
 
+---
+
+Sources:
+
+-https://docs.oracle.com/javase/tutorial/getStarted/cupojava/netbeans.html
+
+-http://download.java.net/jdk8/jfxdocs/javafx/scene/doc-files/cssref.html
+
+-http://docs.oracle.com/javase/8/javase-clienttechnologies.htm
+
 **Adendum 7/6/2017*
 https://www.youtube.com/watch?v=h3l4qz76JhQ This is the link we used to understand what was happening with back propagation and we had to make necessary changes to accomodate the different layers we were. But used the same approach to calculate the errors and deltas at the different layers. 
 
